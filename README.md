@@ -1,33 +1,10 @@
-# Halo, saya Yusuf Dwi 👋 | Hi, I'm Yusuf Dwi
+halo, aku Yusuf 👋
 
-**Web Developer & AI Video Creator** dari Kediri, Indonesia. Saya membangun website dan dashboard Web3 yang cepat dan mudah digunakan, serta konten video berbasis AI.
+lagi seneng bangun web sama bikin video AI dari Kediri. kebanyakan ngoprek TypeScript / Next.js, kadang nyampur Web3.
 
-**Web Developer & AI Video Creator** based in Kediri, Indonesia. I build fast, user-friendly websites and Web3 dashboards, plus AI-powered video content.
+beberapa yang udah live:
 
-## 🛠️ Tech Stack
+- **[Token Radar](https://github.com/Babi-1987/token-radar-web)** — dashboard buat mantau token yang lagi trending. live di [token-radar-web.vercel.app](https://token-radar-web.vercel.app)
+- **[KMTW](https://github.com/Babi-1987/kmtw)** — belajar Web3 pelan-pelan, dari dasar blockchain sampai cara aman bikin wallet. live di [kmtw-vercel.vercel.app](https://kmtw-vercel.vercel.app)
 
-- **Frontend:** TypeScript, JavaScript, React, Next.js, HTML, CSS
-- **Tools & Platform:** Git, GitHub, Vercel
-- **Focus / Fokus:** Web3 dashboards, interactive UI, AI video creation
-
-## 🚀 Proyek Live | Live Projects
-
-### [Token Radar](https://github.com/Babi-1987/token-radar-web)
-Dashboard token live: token trending, grafik interaktif, dan watchlist. / A live token dashboard with trending tokens, interactive charts, and a watchlist.
-
-🔗 **Live demo:** https://token-radar-web.vercel.app
-
-### [KMTW — Kenali Web3](https://github.com/Babi-1987/kmtw)
-Situs edukasi Web3 interaktif: dasar blockchain, cara membuat wallet, dan panduan menghindari penipuan. / An interactive Web3 education site: blockchain basics, wallet setup, and scam-safety guides.
-
-🔗 **Live demo:** https://kmtw-vercel.vercel.app
-
-## 📫 Kontak | Contact
-
-- **Email:** [yusufkabol79@gmail.com](mailto:yusufkabol79@gmail.com)
-- **WhatsApp:** [+62 856-4808-8201](https://wa.me/6285648088201)
-- **Lokasi / Location:** Kediri, Indonesia
-
----
-
-💼 Terbuka untuk peluang kerja dan kolaborasi. / Open to job opportunities and collaboration.
+mau ngobrol? email aja ke [yusufkabol79@gmail.com](mailto:yusufkabol79@gmail.com) atau WA [+62 856-4808-8201](https://wa.me/6285648088201).
